@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zomblex - Casual Indie Game Developer</title>
+    <meta name="description" content="Zomblex is a playful indie game studio focused on fun, visually vibrant, and engaging mobile games like Cosmic Trace.">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    
+    <!-- Lively Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <div class="ambient-glow-1"></div>
+    <div class="ambient-glow-2"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo bouncy">
+                <img src="assets/images/zomblex_splat.svg" alt="Splat" class="logo-splat">
+                <span class="logo-text">ZOMBLEX</span>
+            </a>
+            <div class="mobile-menu-btn"><i class="ph ph-list"></i></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#games">Games</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-btn">Get In Touch</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content setup-anim">
+                    <div class="brand-header">
+                        <img src="assets/images/zomblex_splat.svg" alt="Splat Hero" class="hero-splat bounce-in">
+                        <h1 class="brand-title slide-up-bounce">ZOMBLEX</h1>
+                    </div>
+                    <p class="tagline slide-up delay-1">Fun, messy, and insanely engaging games.</p>
+                    
+                    <div class="featured-game-card slide-up delay-2 bouncy-card" style="padding: 0; overflow: hidden;">
+                        <img src="assets/images/cosmic_feature.png?v=2" alt="Cosmic Trace Featured" style="width: 100%; height: 230px; object-fit: cover; border-bottom: 3px solid rgba(0,0,0,0.05);">
+                        <div class="card-content" style="padding: 25px;">
+                            <span class="badge fun-bg" style="margin-top: -10px;">Featured Game</span>
+                            <div class="featured-title-wrap" style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
+                                <img src="assets/images/cosmic_icon.png?v=2" alt="Cosmic Trace" style="width: 50px; height: 50px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1);">
+                                <h2 style="margin: 0; font-size: 2rem;">Cosmic Trace</h2>
+                            </div>
+                            <p>Capture territory and dodge deadly obstacles while collecting power-ups in this high-speed arcade thriller!</p>
+                            <a href="https://play.google.com/store/apps/details?id=com.gamely.zoomreimagined" target="_blank" rel="noopener noreferrer" class="btn primary-btn jelly-btn">
+                                <i class="ph-fill ph-google-play-logo"></i>
+                                <span>Play on Android</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#games" class="scroll-indicator fade-in delay-3 bounce-float">
+                <i class="ph-bold ph-caret-double-down"></i>
+                <span class="scroll-text">Dive In</span>
+            </a>
+        </section>
+
+        <!-- Games Section -->
+        <section id="games" class="section games-section">
+            <div class="wave-divider-top"></div>
+            <div class="container reveal">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Our <span class="highlight-text">Adventures</span></h2>
+                    <p class="section-subtitle">Jump into our colorful worlds.</p>
+                </div>
+
+                <div class="game-grid">
+                    <!-- Cosmic Trace -->
+                    <div class="bouncy-card game-card">
+                        <img src="assets/images/cosmic_feature.png?v=2" alt="Cosmic Trace" class="game-feature-img float-slow">
+                        <div class="game-card-info">
+                            <img src="assets/images/cosmic_icon.png?v=2" alt="Cosmic Trace Icon" class="game-icon">
+                            <h3>Cosmic Trace</h3>
+                            <p>Master the cosmos in this fast-paced neon arcade adventure. Capture territory, dodge deadly obstacles, and grab power-ups!</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Shadow Slice -->
+                    <div class="bouncy-card game-card">
+                        <img src="assets/images/shadow_feature.png?v=2" alt="Shadow Slice" class="game-feature-img float-slow" style="animation-delay: 1s;">
+                        <div class="game-card-info">
+                            <img src="assets/images/shadow_icon.png?v=2" alt="Shadow Slice Icon" class="game-icon">
+                            <h3>Shadow Slice</h3>
+                            <p>Become the ultimate ninja! Slice through intense stages, defeat epic bosses, and climb the high-score leaderboard.</p>
+                        </div>
+                    </div>
+
+                    <!-- Clone Doodle -->
+                    <div class="bouncy-card game-card">
+                        <img src="assets/images/clone_feature.png?v=2" alt="Clone Doodle" class="game-feature-img float-slow" style="animation-delay: 2s;">
+                        <div class="game-card-info">
+                            <img src="assets/images/clone_icon.png?v=2" alt="Clone Doodle Icon" class="game-icon">
+                            <h3>Clone Doodle</h3>
+                            <p>An incredibly fun, endless survival doodle game! Hold the screen to protect your clones from wacky bats, ghosts, and slimes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wave-divider-bottom"></div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="section features-section">
+            <div class="container reveal">
+                <div class="section-header center">
+                    <h2 class="section-title">Why it's <span class="highlight-text">Fun</span></h2>
+                    <p class="section-subtitle">What makes Zomblex games incredibly addictive.</p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card bouncy-hover">
+                        <div class="icon-wrapper green-pop"><i class="ph-fill ph-game-controller"></i></div>
+                        <h3>Casual & Minimal</h3>
+                        <p>Easy to pick up and play instantly. Pure, distilled fun without the clutter.</p>
+                    </div>
+                    <div class="feature-card bouncy-hover">
+                        <div class="icon-wrapper orange-pop"><i class="ph-fill ph-palette"></i></div>
+                        <h3>Beautiful Art</h3>
+                        <p>Incredibly beautiful backgrounds and expressive characters that pop right off the screen.</p>
+                    </div>
+                    <div class="feature-card bouncy-hover">
+                        <div class="icon-wrapper blue-pop"><i class="ph-fill ph-lightning"></i></div>
+                        <h3>Fluid Gameplay</h3>
+                        <p>Buttery smooth, brilliantly responsive interactions that react perfectly to every touch.</p>
+                    </div>
+                    <div class="feature-card bouncy-hover">
+                        <div class="icon-wrapper purple-pop"><i class="ph-fill ph-battery-charging"></i></div>
+                        <h3>Highly Optimized</h3>
+                        <p>Runs amazingly well and saves battery, even on phones with low storage or processing power.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section reveal">
+            <div class="container">
+                <div class="about-content bouncy-card text-center">
+                    <div class="about-visual-center">
+                        <img src="assets/images/zomblex_splat.svg" alt="Splat About" class="about-splat bounce-float">
+                    </div>
+                    <div class="about-text">
+                        <h2 class="section-title">About <span class="highlight-text">Zomblex</span></h2>
+                        <p class="lead text-dark">We believe gaming should be purely fun, highly polished, and beautifully messy.</p>
+                        <p>Zomblex is an independent studio pouring our hearts into creating casual experiences that bring joy. We mix gorgeous vivid art styles with snappy game mechanics to craft titles that feel amazing right from the first tap.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section reveal">
+            <div class="container">
+                <div class="contact-box bouncy-card text-center text-white bg-green">
+                    <h2 class="section-title text-white">Let's <span class="highlight-white">Chat!</span></h2>
+                    <p class="text-white">Questions, feedback, or just want to say hi? We're all ears.</p>
+                    <a href="mailto:hello@zomblex.com" class="btn jelly-btn white-btn mt-4">
+                        <i class="ph-bold ph-envelope-simple"></i> hello@zomblex.com
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo-text">ZOMBLEX</div>
+                <p>Fun, messy, and insanely engaging games.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#games">Games</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zomblex. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
